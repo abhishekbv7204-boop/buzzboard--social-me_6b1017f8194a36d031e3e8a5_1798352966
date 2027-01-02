@@ -1,0 +1,1 @@
+A 5-10 minute video demonstrating the complete BuzzBoard application workflow from post creation through approval, scheduling, and publishing.
